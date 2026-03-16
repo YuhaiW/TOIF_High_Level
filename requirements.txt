@@ -1,7 +1,10 @@
 openai>=1.0.0
 anthropic>=0.18.0
 
-# Optional: Local Qwen2-VL
-# torch>=2.0.0
-# transformers>=4.37.0
-# accelerate
+# Local Qwen2-VL
+torch>=2.0.0
+transformers>=4.37.0
+accelerate
+bitsandbytes
+Pillow
+requests
